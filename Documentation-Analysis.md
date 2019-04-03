@@ -23,13 +23,23 @@ GameController.vb
 * Much more inline documentation in this class, however it had some functions with no documentation at all.
 
 GameLogic.vb
-
+* No overall class summary. Small class, it's main class that game itself runs off. 
+* While it doesn't have any class summary, it has inline documentation explaining what most of the lines of code do.
 
 GameResources.vb
+* No overall class summary.
+* No summary for LoadFonts(), LoadImages(), LoadSounds(), LoadMusic(). Makes sense considering the names of the functions are fairly meta.
+* Summary documentation for GameFont(), GameImage(), GameSound(), GameMusic(), LoadResources(), 
+* No documentation for ShowLoadingScreen(), PlaySwinGameIntro(), ShowMessage(), EndLoadingScreen(), NewFont(), NewImage(), NewTransparentColorImage(), NewTransparentColourImage(), NewSound(), NewMusic(), FreeFonts(), FreeImages(), FreeSounds(), FreeMusic(), FreeResources().
+*Overall pretty bad documentation for this class. May be because it's just loading in/freeing up resources for the game. Nevertheless, the documentation could be better. Minimal inline documentation, however there is some.
 
 GameState.vb
+* Has overall class summary.
+* Proper documentation for each game state enumeration: ViewingMainMenu, ViewingGameMenu, ViewingHighScores, AlteringSettings, Deploying, Discovering, EndingGame, Quitting
 
 HighScoreController.vb
+* Has overall class summary.
+* Sufficient summary documentation with additional remarks for: Score structure, CompareTo(), LoadScores(), SaveScores(), DrawHighScores(), HandleHighScoreInput(), ReadHighScore()
 
 MenuController.vb
 
