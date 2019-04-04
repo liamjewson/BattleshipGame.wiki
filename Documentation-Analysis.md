@@ -74,31 +74,62 @@ AIOption.vb
 * Simple enumeration class to determine opponent difficult level, each level (Easy, Medium, Hard) documented with a summary.
 
 AIPlayer.vb
-* Has overall class summary
+* Has overall class summary.
 * Sufficient summary documentation with additional remarks for: Location class, Row(), Column(), New(), some operator function, another weird operator function, GenerateCoords(), ProcessShot(), Attack(), Delay()
 * Fair amount of inline documentation throughout this class
 * No documentation for another New() function. 
 
 AttackResult.vb
+* Has overall class summary.
+* Sufficient summary documentation with additional remarks for: Value(), Ship(), Text(), Row(), Column(), New(), other New(), ToString()
 
 BattleShipsGame.vb
+* Has overall class summary.
+* Sufficient summary documentation with additional remarks for: AttackCompletedHandler(), AttackCompleted(), Player(), AddDeployedPlayer(), CompleteDeployment(), Shoot()
+* Some inline documentation
 
 Direction.vb
+* Has overall class summary.
+* Has summaries for each enumeration.
+* Nothing else in class
 
 ISeaGrid.vb
+* Has overall class summary.
+* Sufficient summary documentation with additional remarks for: Changed event, Item(), HitTile()
 
 Player.vb
+* Has overall class summary.
+* Sufficient summary documentation with additional remarks for: Game(), Enemy(), EnemyGrid(), PlayerGrid(), ReadyToDeploy(), IsDestroyed(), Ship(), Shots(), Hits(), Missed(), GetShipEnumerator(), GetEnumerator(), Attack(), Shoot()
+* No documentation for: New(), Score(), RandomizeDeployment() 
 
 ResultOfAttack.vb
+* Has overall class summary
+* Documentation of each item in the enumeration
 
 SeaGrid.vb
+* Has overall class summary
+* Sufficient summary documentation with additional remarks for: Changed event, Width(), Height(), ShipsKilled(), Item(), AllDeployed(), New(), MoveShip(), AddShip(), HitTile()
+* Decent amount of inline documentation
 
 SeaGridAdapter.vb
+* Has overall class summary
+* Sufficient summary documentation with additional remarks for: New(), MyGrid_Changed, Item(), Changed event, Width(), Height(), HitTile()
 
 Ship.vb
+* Has overall class summary
+* Sufficient summary documentation with additional remarks for: Name(), Size(), Hits(), Row(), AddTile(), Remove(), IsDeployed(), Deployed()
+* No documentation for: Column(), Direction(), New(), Hit(), IsDestroyed()
+* Very inconsistent documentation in this class
 
 ShipName.vb
+* Has overall class summary.
+* No summaries of each item in the ShipName enumeration.
 
 Tile.vb
+* Has overall class summary.
+* Sufficient summary documentation with additional remarks for: Shot(), Row(), Column(), Ship(), New(), ClearShip(), View(), Shoot()
+* Lots of inline documentation
 
 TileView.vb
+* Has overall class summary
+* Summaries of each item in the TileView enumeration.
